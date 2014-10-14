@@ -96,7 +96,7 @@ Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenova
 
 ***
 
-### Other Data Type:  
+### Other Data Types:  
   
 ***
 
