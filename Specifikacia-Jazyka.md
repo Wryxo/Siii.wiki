@@ -1,4 +1,4 @@
-**Siii** je jazyk v ktorom nezalezi na white space okrem medzier medzi nazvami a klucovymi slovami.  
+**Siii** je jazyk v ktorom nezalezi na whitespace okrem povinnej 1 medzery medzi nazvami a klucovymi slovami a novym riadkom ako oddlovacom prikazov. 
 Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenovanie premennych, tried a funckii.  
   
 ***
@@ -11,6 +11,7 @@ Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenova
 	inak  
 	inakak  
 	menom  
+	nacitaj  
 	nepravda  
 	nova  
 	nul  
@@ -24,6 +25,7 @@ Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenova
 	trieda  
 	v  
 	vrat  
+	vypis  
   
 ***
 
@@ -97,7 +99,8 @@ Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenova
 ***
 
 ### Other Data Types:  
-  
+ 	mnozina
+
 ***
 
 
