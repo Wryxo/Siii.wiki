@@ -1,6 +1,6 @@
 **Siii** je jazyk v ktorom nezalezi na whitespace okrem povinnej 1 medzery medzi nazvami a klucovymi slovami a novym riadkom ako oddlovacom prikazov. 
 Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenovanie premennych, tried a funckii.  
-Znaky na oddelenie blokov kodu ako funkcie aleob cykly su: < a >
+Znaky na oddelenie blokov kodu su: < a >
   
 ***
 
