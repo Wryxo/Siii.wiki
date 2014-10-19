@@ -26,6 +26,7 @@ Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenova
 	v  
 	vrat  
 	vypis  
+ 	zvonku  
   
 ***
 
@@ -42,10 +43,17 @@ Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenova
 ***
 
 ### Operators:  
-	+,-,*,/,%,^,&,|  
+	+,-,*,/,%,^,&,|  # add sub mul div mod xor and or
 	==, <, >, <=, =>, <>  
-	++, --, **, //, %%, ^^, &&, ||  
+	++, --, **, //, %%, &&, ||  
 	=  
+
+ 	Examples:  
+ 	int x = 7   
+ 	x++        # x = 8   
+ 	x // 2     # x = 4
+ 	x || 1     # x = 5
+ 	x && 3     # x = 1
   
 ***
 
@@ -55,8 +63,12 @@ Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenova
 ***
 
 ### Array:  
-	type[]  
-  
+	type[size]  # zadeklaruje pole velkosti size daneho typu  
+   	
+ 	Example:
+ 	int[10] array
+ 	array[0] = 1
+
 ***
 
 ### Variable declaration:  
@@ -90,7 +102,7 @@ Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenova
 ***
 
 ### Functions:  
-	FunctionName return_type (type1 var1, type2 var2, var3)  
+	FunctionName return_type (type1 var1, type2 var2, type3 var3)  
 		statement  
 		statement  
 		vrat expression  
@@ -99,12 +111,15 @@ Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenova
 ***
 
 ### Other Data Types:  
- 	mnozina
+ 	type{size}   # zadeklaruje mnozinu velkosti size daneho typu  
+ 	
+ 	Example:
+ 	int{10} mnozina;
+ 	mnozina.add(1)  # prida do mnoziny prvok, vrati true/false ci sa to podarilo
+ 	mnozina.contains(1)  # zisti ci sa dany prvok nachadza v mnozine
+
 
 ***
 
-
-### Classes:   
-	trieda ClassName(ParentClass)  
-		function/variable   
-		function/variable   
+### External Functions:
+ 	zvonku function_name return_type (arguments)
