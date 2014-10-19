@@ -1,4 +1,4 @@
-### Sort  
+### Prvocisla  
 	int n = nacitaj()
 	int i
 	bool[100000] sito
