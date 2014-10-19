@@ -1,5 +1,6 @@
 **Siii** je jazyk v ktorom nezalezi na whitespace okrem povinnej 1 medzery medzi nazvami a klucovymi slovami a novym riadkom ako oddlovacom prikazov. 
 Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenovanie premennych, tried a funckii.  
+Znaky na oddelenie blokov kodu ako funkcie aleob cykly su: < a >
   
 ***
 
@@ -44,9 +45,9 @@ Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenova
 
 ### Operators:  
 	+,-,*,/,%,^,&,|  # add sub mul div mod xor and or
-	==, <, >, <=, =>, <>  
-	++, --, **, //, %%, &&, ||  
-	=  
+	==, <<, >>, <=, =>, !=   # equal, less than, more than, less equal, more equal, not equal  
+	++, --, **, //, %%, &&, ||  # skrateny zapis x = x OP y  
+	=  # priradenie  
 
  	Examples:  
  	int x = 7   
@@ -79,33 +80,45 @@ Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenova
 
 ### If statement:  
 	ak (expression)  
+		<  
 		statement  
 		statement  
+		>  
 	inakak (expression)  
+		<  
 		statement  
 		statement  
+		>  
 	inak   
+		<  
 		statement  
 		statement  
+		>
   
 ***
 
 ### Loops:  
-	pokial (expression)  
+	pokial (expression)
+		<    
 		statement  
 		statement  
+		>  
   
 	pre varname v {start,end}  
+		<  
 		statement  
 		statement  
+		>  
   
 ***
 
 ### Functions:  
 	FunctionName return_type (type1 var1, type2 var2, type3 var3)  
+		<  
 		statement  
 		statement  
 		vrat expression  
+		>   
   
 
 ***
