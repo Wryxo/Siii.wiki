@@ -52,5 +52,18 @@
 		>
 	>
 
+	int n = nacitaj()
+	int i
+	int[] pole
+	pre i v {1, n}
+	<
+		pole.add(nacitaj())
+	>
+	pole = MergeSort(pole)
+	pre i v {0, n-1}
+	<
+		vypis(pole[i])
+	>
+
 ***
 
