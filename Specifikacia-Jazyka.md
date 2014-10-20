@@ -117,7 +117,7 @@ Znaky na oddelenie blokov kodu su: < a > . Premenne su platne v bloku v ktorom b
 ***
 
 ### Functions:  
-	FunctionName return_type (type1 var1, type2 var2, type3 var3)  
+	def FunctionName return_type (type1 var1, type2 var2, type3 var3)  
 		<  
 		statement  
 		statement  
