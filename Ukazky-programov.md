@@ -67,7 +67,8 @@
 
 ***
 
-def Find int (int[] parent, int x)
+### Graf
+	def Find int (int[] parent, int x)
 	<
 		ak (parent[x] == x)
 		<
