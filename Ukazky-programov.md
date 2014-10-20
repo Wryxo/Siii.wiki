@@ -21,3 +21,36 @@
 
 ***
 
+### Sort
+
+	def MergeSort int[] (int[] array)
+	<
+		int[] left
+		int[] right
+		int[] result
+		ak (m.dlzka <= 1)
+		<
+			vrat m
+		> 
+		inak 
+		<
+			int middle = m.dlzka / 2
+			int i
+			pre i v {0, middle}
+			<
+				left.add(m[i])
+			>
+			pre i v {middle+1, m.dlzka - 1}
+			<
+				right.add(m[i])
+			>
+			left = MergeSort(left)
+			right = MergeSort(right)
+			result.add(left)
+			result.add(right)
+			vrat result
+		>
+	>
+
+***
+
