@@ -1,6 +1,6 @@
 **Siii** je jazyk v ktorom nezalezi na whitespace okrem povinnej 1 medzery medzi nazvami a klucovymi slovami a novym riadkom ako oddlovacom prikazov. 
 Nazvy su retazce pismen, cisel a podtrznikov. Tieto nazvy su pouzite na pomenovanie premennych, tried a funckii.  
-Znaky na oddelenie blokov kodu su: < a >
+Znaky na oddelenie blokov kodu su: < a > . Premenne su platne v bloku v ktorom boli deklarovane, odkazovanie sa na premennu v inom bloku sposobi vynimku, to iste plati aj pre pole.
   
 ***
 
@@ -51,7 +51,7 @@ Znaky na oddelenie blokov kodu su: < a >
 
  	Examples:  
  	int x = 7   
- 	x++        # x = 8   
+ 	x ++ 1     # x = 8   
  	x // 2     # x = 4
  	x || 1     # x = 5
  	x && 3     # x = 1
@@ -64,12 +64,16 @@ Znaky na oddelenie blokov kodu su: < a >
 ***
 
 ### Array:  
-	type[size]  # zadeklaruje pole velkosti size daneho typu  
+	type[]  # zadeklaruje pole velkosti size daneho typu  
    	
  	Example:
- 	int[10] array
- 	array[0] = 1
-
+ 	int[] array  
+ 	int[] array2  
+ 	array.add(3)  
+ 	array.add(2)    
+ 	array.add(1)  
+ 	array2.add(1)
+ 	array.add(array)  # array2 = [1, 3, 2, 1]   
 ***
 
 ### Variable declaration:  
@@ -127,10 +131,14 @@ Znaky na oddelenie blokov kodu su: < a >
  	type{size}   # zadeklaruje mnozinu velkosti size daneho typu  
  	
  	Example:
- 	int{10} mnozina;
- 	mnozina.add(1)  # prida do mnoziny prvok, vrati true/false ci sa to podarilo
- 	mnozina.contains(1)  # zisti ci sa dany prvok nachadza v mnozine
-
+ 	int{} mnozina  
+ 	int{} mnozina2  
+ 	mnozina.add(1)  # prida do mnoziny prvok, vrati true/false ci sa to podarilo  
+ 	mnozina2.add(2)  
+ 	mnozina2.add(1)  
+ 	mnozina2.add(3)  
+ 	mnozina.add(mnozina2)  # mnozina = {1, 2, 3}  
+ 	mnozina.contains(1)  # zisti ci sa dany prvok nachadza v mnozine  
 
 ***
 
