@@ -67,3 +67,58 @@
 
 ***
 
+def Find int (int[] parent, int x)
+	<
+		ak (parent[x] == x)
+		<
+			vrat x
+		>
+		inak
+		<
+			vrat Find(parent, parent[x])
+		>
+	>
+
+	def Union nul (int[] parent, int x, int y)
+	<
+		int rootx = Find(x)
+		int rooty = Find(y)
+		parent[rootx] = rooty
+	>
+
+	def Check bool (int[] parent)
+	<
+		int x = Find(0)
+		pre i v {1, parent.dlzka - 1}
+		<
+			ak (Find(i) != x)
+			<
+				vrat Nepravda
+			>
+		>
+		vrat Pravda
+	>
+
+	int n = nacitaj()
+	int m = nacitaj()
+	int[] pole
+	int i
+	pre i v {0, n-1}
+	<
+		pole.add(i)
+	>
+	pre i v {1, m}
+	<
+		int x = nacitaj()
+		int y = nacitaj()
+		Union(pole, x, y)
+	>
+	int x = Find(pole, 0)
+	ak (Check(pole) == Pravda)
+	<
+		vypis("ANO")
+	>
+	inak
+	<
+		vypis("NIE")
+	>
