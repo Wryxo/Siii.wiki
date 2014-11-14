@@ -64,7 +64,7 @@ Znaky na oddelenie blokov kodu su: < a > . Premenne su platne v bloku v ktorom b
 ***
 
 ### Array:  
-	type[]  # zadeklaruje pole velkosti size daneho typu  
+	type[]  # zadeklaruje pole  
    	
  	Example:
  	int[] array  
@@ -73,7 +73,7 @@ Znaky na oddelenie blokov kodu su: < a > . Premenne su platne v bloku v ktorom b
  	array.add(2)    
  	array.add(1)  
  	array2.add(1)
- 	array.add(array)  # array2 = [1, 3, 2, 1]   
+ 	array2.add(array)  # array2 = [1, 3, 2, 1]   
 ***
 
 ### Variable declaration:  
@@ -128,7 +128,7 @@ Znaky na oddelenie blokov kodu su: < a > . Premenne su platne v bloku v ktorom b
 ***
 
 ### Other Data Types:  
- 	type{size}   # zadeklaruje mnozinu velkosti size daneho typu  
+ 	type{}   # zadeklaruje mnozinu   
  	
  	Example:
  	int{} mnozina  
