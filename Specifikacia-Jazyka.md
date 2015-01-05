@@ -59,7 +59,7 @@ Znaky na oddelenie blokov kodu su: < a > . Premenne su platne v bloku v ktorom b
 ***
 
 ### Basic data types:  
-	nic, bool, int, char, string  
+	nic, bool, int, char  
   
 ***
 
@@ -67,18 +67,12 @@ Znaky na oddelenie blokov kodu su: < a > . Premenne su platne v bloku v ktorom b
 	type[]  # zadeklaruje pole  
    	
  	Example:
- 	int[] array  
- 	int[] array2  
- 	array.add(3)  
- 	array.add(2)    
- 	array.add(1)  
- 	array2.add(1)
- 	array2.add(array)  # array2 = [1, 3, 2, 1]   
+ 	int[] array = [0:7]         
 ***
 
 ### Variable declaration:  
-	type menom varname  
-	type menom varname = value  
+	type varname  
+	type varname = value  
   
 ***
 
@@ -108,7 +102,7 @@ Znaky na oddelenie blokov kodu su: < a > . Premenne su platne v bloku v ktorom b
 		statement  
 		>  
   
-	pre varname v {start,end}  
+	pre varname v [start,end]  
 		<  
 		statement  
 		statement  
